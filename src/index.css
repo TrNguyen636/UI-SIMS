@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/* 
+  SIMS Global UI Overrides
+  - Lock all custom border-radius classes between 5px and 10px (set to 8px).
+  - Retain fully rounded styles for circular avatars, profile marks, and pill buttons.
+  - Disable all box shadows globally.
+*/
+
+[class*="rounded-"] {
+  border-radius: 8px !important;
+}
+
+.rounded-full, [class*="rounded-full"] {
+  border-radius: 9999px !important;
+}
+
+[class*="shadow"] {
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+/* 
+  SIMS Typography & Data Text Overrides
+  - Convert all table body cells and nested text to normal regular weight (non-bold).
+  - Enforce standard theme text color (normal black in light theme, white in dark theme).
+*/
+
+table tbody td,
+[class*="table"] tbody td {
+  font-weight: 400 !important;
+  color: var(--theme-text) !important;
+}
+
+table tbody td *,
+[class*="table"] tbody td * {
+  font-weight: 400 !important;
+}
