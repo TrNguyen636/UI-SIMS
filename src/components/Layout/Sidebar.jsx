@@ -13,7 +13,9 @@ import {
   ChevronLeft,
   ChevronRight,
   Check,
-  Palette
+  Palette,
+  Calendar,
+  ClipboardCheck
 } from 'lucide-react';
 import { useTheme, themes } from '../../context/ThemeContext';
 import { useAuth } from '../../context/AuthContext';
@@ -60,6 +62,8 @@ const Sidebar = ({ isCollapsed, setIsCollapsed }) => {
     { name: 'My class', path: '/student/class', icon: School },
     { name: 'Course Material', path: '/student/materials', icon: BookOpen },
     { name: 'Assignment', path: '/student/assignments', icon: GraduationCap },
+    { name: 'Schedule', path: '/student/schedule', icon: Calendar },
+    { name: 'Attendance', path: '/student/attendance', icon: ClipboardCheck },
   ];
 
   const lecturerMenus = [
@@ -67,6 +71,8 @@ const Sidebar = ({ isCollapsed, setIsCollapsed }) => {
     { name: 'My class', path: '/lecturer/class', icon: School },
     { name: 'Course Material', path: '/lecturer/materials', icon: BookOpen },
     { name: 'Assignment', path: '/lecturer/assignments', icon: GraduationCap },
+    { name: 'Schedule', path: '/lecturer/schedule', icon: Calendar },
+    { name: 'Attendance', path: '/lecturer/attendance', icon: ClipboardCheck },
   ];
 
   const menus = user?.role === 'STUDENT' 

@@ -13,7 +13,7 @@ const PrivateRoute = ({ children, allowedRoles }) => {
   // Đã đăng nhập nhưng sai Role -> Đá về Home (hoặc trang 403)
   if (allowedRoles && !allowedRoles.includes(user.role)) {
     return <Navigate to="/" replace />;
-  }
+  } 
 
   return children;
 };

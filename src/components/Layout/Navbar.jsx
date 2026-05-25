@@ -16,17 +16,7 @@ const Navbar = ({ isCollapsed, setIsCollapsed }) => {
   return (
     <header className="h-20 bg-[var(--theme-sidebarBg)]/80 backdrop-blur-md border-b border-[var(--theme-border)] flex items-center justify-between px-6 md:px-8 sticky top-0 z-40 transition-all duration-300">
       
-      {/* Centered Logo Brand Mark */}
-      {!isSearchExpanded && (
-        <div className="absolute left-1/2 -translate-x-1/2 flex items-center gap-2 pointer-events-none animate-in fade-in duration-300">
-          <div className="w-9 h-9 bg-gradient-to-tr from-[var(--theme-primary)] to-[var(--theme-primaryDark)] rounded-[8px] flex items-center justify-center text-white shadow-none flex-shrink-0">
-            <GraduationCap size={18} strokeWidth={2.5} />
-          </div>
-          <span className="text-base sm:text-lg font-black tracking-tight text-[var(--theme-text)] hidden xs:inline-block">
-            SIMS <span className="text-[var(--theme-primary)] font-black">{user?.role === 'STUDENT' ? 'Student' : 'Admin'}</span>
-          </span>
-        </div>
-      )}
+
       
       {/* Search & Mobile Toggle */}
       <div className="flex items-center gap-4 flex-1">
