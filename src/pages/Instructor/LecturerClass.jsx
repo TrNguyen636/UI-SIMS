@@ -8,46 +8,46 @@ const LecturerClass = () => {
 
   // Mock list of classes taught
   const classesList = [
-    { 
-      id: 'c1', 
-      code: 'IT101', 
-      name: 'Software Engineering', 
-      subject: 'SE-IT101', 
-      students: 35, 
-      schedule: 'Mon 08:00 - 10:30', 
+    {
+      id: 'c1',
+      code: 'IT101',
+      name: 'Software Engineering',
+      subject: 'SE-IT101',
+      students: 35,
+      schedule: 'Mon 08:00 - 10:30',
       room: 'R201'
     },
-    { 
-      id: 'c2', 
-      code: 'IT102', 
-      name: 'Database Management Systems', 
-      subject: 'DBMS-IT102', 
-      students: 28, 
-      schedule: 'Tue 13:30 - 16:00', 
+    {
+      id: 'c2',
+      code: 'IT102',
+      name: 'Database Management Systems',
+      subject: 'DBMS-IT102',
+      students: 28,
+      schedule: 'Tue 13:30 - 16:00',
       room: 'R305'
     },
-    { 
-      id: 'c3', 
-      code: 'IT103', 
-      name: 'Web Application Development', 
-      subject: 'WAD-IT103', 
-      students: 30, 
-      schedule: 'Wed 08:00 - 10:30', 
+    {
+      id: 'c3',
+      code: 'IT103',
+      name: 'Web Application Development',
+      subject: 'WAD-IT103',
+      students: 30,
+      schedule: 'Wed 08:00 - 10:30',
       room: 'Lab 2'
     },
-    { 
-      id: 'c4', 
-      code: 'MATH201', 
-      name: 'Probability and Statistics', 
-      subject: 'MATH-201', 
-      students: 25, 
-      schedule: 'Fri 10:00 - 12:30', 
+    {
+      id: 'c4',
+      code: 'MATH201',
+      name: 'Probability and Statistics',
+      subject: 'MATH-201',
+      students: 25,
+      schedule: 'Fri 10:00 - 12:30',
       room: 'R102'
     }
   ];
 
   return (
-    <motion.div 
+    <motion.div
       initial={{ opacity: 0, y: 10 }}
       animate={{ opacity: 1, y: 0 }}
       className="space-y-6 text-[var(--theme-text)]"
@@ -70,7 +70,7 @@ const LecturerClass = () => {
                   Room: {item.room}
                 </span>
               </div>
-              
+
               <h3 className="text-xl font-bold text-[var(--theme-text)] mb-1">{item.name}</h3>
               <p className="text-xs text-[var(--theme-text)]/50 font-bold mb-6 flex items-center gap-1">
                 <BookOpen size={12} />
@@ -89,7 +89,7 @@ const LecturerClass = () => {
               </div>
             </div>
 
-            <button 
+            <button
               onClick={() => navigate(`/lecturer/class/view/${item.code}`)}
               className="w-full py-2.5 bg-[var(--theme-hover)] text-[var(--theme-text)] hover:bg-[var(--theme-primary)]/10 hover:text-[var(--theme-primary)] font-bold text-xs uppercase tracking-widest rounded-[8px] flex items-center justify-center gap-2 transition-all active:scale-[0.99] border-2 border-transparent"
             >

@@ -31,6 +31,7 @@ import StudentSubmitAssignment from "../pages/Students/StudentSubmitAssignment";
 import StudentEnrollCourse from "../pages/Students/StudentEnrollCourse";
 import StudentSchedule from "../pages/Students/StudentSchedule";
 import StudentAttendance from "../pages/Students/StudentAttendance";
+import StudentProfile from "../pages/Students/StudentProfile";
 
 // Lecturer/Instructor Pages
 import LecturerDashboard from "../pages/Instructor/LecturerDashboard";
@@ -43,6 +44,7 @@ import LecturerGradeAssignment from "../pages/Instructor/LecturerGradeAssignment
 import LecturerViewClass from "../pages/Instructor/LecturerViewClass";
 import LecturerSchedule from "../pages/Instructor/LecturerSchedule";
 import LecturerAttendance from "../pages/Instructor/LecturerAttendance";
+import LecturerProfile from "../pages/Instructor/LecturerProfile";
 
 function AppRoutes() {
   return (
@@ -101,6 +103,7 @@ function AppRoutes() {
         <Route path="assignments/view/:id" element={<StudentSubmitAssignment />} />
         <Route path="schedule" element={<StudentSchedule />} />
         <Route path="attendance" element={<StudentAttendance />} />
+        <Route path="profile" element={<StudentProfile />} />
       </Route>
 
       {/* ======================================================== */}
@@ -127,6 +130,7 @@ function AppRoutes() {
         <Route path="assignments/grade/:assignmentId/:studentId" element={<LecturerGradeAssignment />} />
         <Route path="schedule" element={<LecturerSchedule />} />
         <Route path="attendance" element={<LecturerAttendance />} />
+        <Route path="profile" element={<LecturerProfile />} />
       </Route>
 
       {/* ======================================================== */}
